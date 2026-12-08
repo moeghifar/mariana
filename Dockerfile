@@ -1,6 +1,6 @@
 # Hardened image for mariana. Build: docker build --build-arg APP_VERSION=$(git describe --tags --always) -t mariana .
 # Base images are pinned by digest; bump them deliberately.
-FROM cgr.dev/chainguard/go:latest@sha256:b42c64f7559093cf20910fc6fe750884dd55c74057a16cbeedbba42c4f9b31f8 AS builder
+FROM cgr.dev/chainguard/go:latest@sha256:e88610edf0ce96b931e3450fa32efeac744e07add006ed79f3c299de11a28e8d AS builder
 
 WORKDIR /workdir
 
